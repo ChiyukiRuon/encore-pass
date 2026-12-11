@@ -43,6 +43,8 @@ Activity presets do not change consent or issuer identity. Inactive metadata and
 
 EncorePass calls the [Wallet MCP Pass REST API](https://walletmcppass.com/#api) from the server. It needs no API key and no local Apple certificate.
 
+Every create request supplies the project support address `support@chiyukiruon.top` as `contact_email` and sets `x402_ready` to `false`.
+
 1. Edit the event, images and style. Without signing consent, export downloads an editable JSON draft.
 2. Turn on the signing switch and confirm sending the current data to the third party. If a barcode is visible, confirm its format and content separately.
 3. The server prepares the images, sends `POST https://walletmcppass.com/api/passes` and reads `download_url`.

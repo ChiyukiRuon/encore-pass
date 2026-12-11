@@ -53,6 +53,8 @@ export async function remoteSign(
     const snake = (key: string) =>
         key.replace(/[A-Z]/g, (letter) => '_' + letter.toLowerCase())
     const payload: Record<string, unknown> = {
+        contact_email: 'support@chiyukiruon.top',
+        x402_ready: false,
         style: posterGeneric ? 'generic' : 'eventTicket',
         organization_name: pass.organizationName,
         description: pass.description,

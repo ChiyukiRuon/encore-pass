@@ -80,7 +80,7 @@ function BarcodePreview({ barcode }: { barcode: TicketBarcode }) {
             {(problem || failed) && (
                 <span className="pass-barcode-error">条码内容无效</span>
             )}
-            <span className="pass-barcode-alt">仅供展示</span>
+            {/* <span className="pass-barcode-alt">仅供展示</span> */}
         </div>
     )
 }

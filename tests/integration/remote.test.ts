@@ -163,9 +163,11 @@ it.each(['eventTicket', 'posterEventTicket', 'posterGeneric'] as const)(
                                     Buffer.from(sent as string, 'base64'),
                                 ).toEqual(resources[`${output}@3x.png`])
                         }
-                        expect(payload.style).toBe(
-                            native ? 'generic' : 'eventTicket',
-                        )
+                        expect(payload).toMatchObject({
+                            style: native ? 'generic' : 'eventTicket',
+                            contact_email: 'support@chiyukiruon.top',
+                            x402_ready: false,
+                        })
                         expect(payload.poster === true).toBe(native)
                         expect(payload.semantic_layout === true).toBe(semantic)
                         expect(!!payload.barcode_message).toBe(barcodeEnabled)
